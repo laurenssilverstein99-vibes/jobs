@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+*.log
+.env
+.env.local
+.DS_Store
+
+# SQLite database files (runtime data)
+*.db
+*.db-journal
+*.sqlite
+data/
