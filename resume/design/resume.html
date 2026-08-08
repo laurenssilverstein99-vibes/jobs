@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lauren Silverstein — Resume</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink:      #14181f;
+    --body:     #333b47;
+    --muted:    #767f8c;
+    --accent:   #1f3a5f;
+    --rule:     #dfe3e9;
+    --fill:     #fdf0d0;
+    --fill-line:#d9a441;
+
+    --page-w:   816px;
+    --page-h:   1056px;
+    --margin:   50px;
+
+    --label-col: 118px;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #eceef1;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 10.2px;
+    line-height: 1.46;
+    color: var(--body);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    font-feature-settings: 'kern' 1, 'liga' 1, 'tnum' 1;
+  }
+
+  .page {
+    width: var(--page-w);
+    height: var(--page-h);
+    margin: 24px auto;
+    padding: var(--margin);
+    background: #fff;
+    box-shadow: 0 2px 18px rgba(20,24,31,.13);
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* ---------- masthead ---------- */
+
+  .name {
+    font-size: 35px;
+    font-weight: 600;
+    letter-spacing: -0.025em;
+    color: var(--ink);
+    line-height: 1.05;
+  }
+
+  .contact {
+    margin-top: 7px;
+    font-size: 10.2px;
+    color: var(--muted);
+    letter-spacing: 0.005em;
+  }
+  .contact span { margin: 0 7px; color: #c3c9d2; }
+  .contact a { color: inherit; text-decoration: none; }
+
+  .summary {
+    margin-top: 13px;
+    font-size: 11.3px;
+    line-height: 1.52;
+    color: var(--body);
+    max-width: 660px;
+  }
+  .summary strong { font-weight: 600; color: var(--ink); }
+
+  /* ---------- sections ---------- */
+
+  section { margin-top: 18px; }
+
+  .section-label {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.155em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 11px;
+  }
+  .section-label::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--rule);
+  }
+
+  /* ---------- jobs ---------- */
+
+  .job + .job { margin-top: 15px; }
+
+  .job-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 10px;
+  }
+  .employer {
+    font-size: 13.4px;
+    font-weight: 600;
+    letter-spacing: -0.008em;
+    color: var(--ink);
+  }
+  .kind {
+    flex: 1;
+    font-size: 9.8px;
+    color: var(--muted);
+  }
+  .dates {
+    font-size: 10px;
+    font-weight: 500;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+
+  .titles {
+    margin-top: 2px;
+    font-size: 10.3px;
+    font-weight: 600;
+    color: var(--accent);
+  }
+  .titles .sep { color: #b9c2ce; font-weight: 400; margin: 0 5px; }
+  .titles .prior { font-weight: 500; color: var(--muted); }
+
+  ul { list-style: none; margin-top: 7px; }
+  li {
+    position: relative;
+    padding-left: 13px;
+    margin-top: 4.2px;
+  }
+  li::before {
+    content: '';
+    position: absolute;
+    left: 2px;
+    top: 5.4px;
+    width: 3px;
+    height: 3px;
+    border-radius: 50%;
+    background: #aeb6c2;
+  }
+
+  /* ---------- selected engagements ---------- */
+
+  .engagements {
+    margin-top: 10px;
+    padding: 9px 0 9px 13px;
+    border-left: 2px solid var(--rule);
+  }
+  .eng-label {
+    font-size: 8.8px;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 6px;
+  }
+  .eng {
+    margin-top: 4.5px;
+    padding-left: 0;
+  }
+  .eng::before { display: none; }
+  .eng .client {
+    font-weight: 600;
+    color: var(--ink);
+  }
+  .eng .sector { color: var(--muted); }
+
+  /* ---------- label / value grid ---------- */
+
+  .row {
+    display: grid;
+    grid-template-columns: var(--label-col) 1fr;
+    gap: 12px;
+    margin-top: 5.5px;
+  }
+  .row:first-of-type { margin-top: 0; }
+  .row dt {
+    font-size: 9.7px;
+    font-weight: 600;
+    color: var(--ink);
+    letter-spacing: 0.01em;
+  }
+  .row dd { font-size: 10.2px; }
+
+  /* ---------- to-fill markers ---------- */
+
+  .fill {
+    background: var(--fill);
+    border-bottom: 1px dotted var(--fill-line);
+    padding: 0 2px;
+    border-radius: 2px;
+    color: #7a5a12;
+    font-weight: 500;
+  }
+
+  .spacer { flex: 1; }
+
+  /* ---------- print ---------- */
+
+  @page { size: 8.5in 11in; margin: 0; }
+
+  @media print {
+    body { background: #fff; }
+    .page {
+      margin: 0;
+      box-shadow: none;
+      width: 8.5in;
+      height: 11in;
+      padding: 0.52in;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <div class="name">Lauren Silverstein</div>
+    <div class="contact">
+      Brooklyn, NY <span>&middot;</span> 215-805-1253 <span>&middot;</span>
+      <a href="mailto:laurenssilverstein99@gmail.com">laurenssilverstein99@gmail.com</a>
+    </div>
+    <p class="summary">
+      Engagement leader at an innovation, brand and experience consultancy. Five years
+      turning ambiguous client questions into delivered work &mdash; brand and platform
+      strategy for <strong>AdventHealth</strong>, <strong>PowerSchool</strong>,
+      <strong>National Vision</strong> and <strong>The Just Trust</strong>. Trusted with
+      CEO-level relationships and the operational rigor behind them.
+    </p>
+  </header>
+
+  <section>
+    <div class="section-label">Experience</div>
+
+    <div class="job">
+      <div class="job-head">
+        <span class="employer">Proto</span>
+        <span class="kind">Innovation, brand &amp; experience consultancy &middot; New York</span>
+        <span class="dates">2025 &mdash; Present</span>
+      </div>
+      <div class="titles">
+        Senior Engagement Manager <span class="sep">|</span>
+        <span class="prior">Engagement Manager, 2025&ndash;2026</span>
+      </div>
+
+      <ul>
+        <li>Promoted within nine months of joining, in recognition of delivery leadership
+            across six client engagements</li>
+        <li>Lead end-to-end delivery of brand, platform and innovation engagements across
+            healthcare, education, retail and philanthropy, owning scope, budget, staffing
+            and timeline</li>
+        <li>Day-to-day client lead across four accounts, partnering directly with CEOs and
+            C-level executives to turn ambiguous business questions into structured
+            workplans and decision-ready recommendations</li>
+        <li>Own commercial health of <span class="fill">$XM</span> in active engagements:
+            scoping SOWs, forecasting resourcing and utilization, surfacing scope risk early
+            and converting <span class="fill">#</span> projects into
+            <span class="fill">$X</span> of follow-on work</li>
+        <li>Anticipate client and team needs to improve how the work gets made, establishing
+            <span class="fill">process</span> now used across <span class="fill">#</span>
+            project teams; mentor <span class="fill">#</span> engagement managers</li>
+        <li>Ran LearnWell (brand positioning and portfolio architecture for a growth ambition)
+            and Stand Together (audience engagement strategy in mental health) concurrently,
+            holding project plans, SOWs, budgets and resourcing across both</li>
+      </ul>
+
+      <div class="engagements">
+        <div class="eng-label">Selected engagements</div>
+        <ul>
+          <li class="eng"><span class="client">The Just Trust</span>
+            <span class="sector">&mdash; criminal justice reform.</span>
+            Led a TED-style donor presentation for a high-net-worth fundraising dinner,
+            working directly with the CEO and C-suite; a first-time donor committed
+            $1M+ on the spot</li>
+          <li class="eng"><span class="client">PowerSchool</span>
+            <span class="sector">&mdash; education technology.</span>
+            Defining the future vision for the platform, the minimum viable platform and a
+            working proof-of-concept prototype</li>
+          <li class="eng"><span class="client">AdventHealth</span>
+            <span class="sector">&mdash; health system.</span>
+            Digital platform strategy that set a new north star vision and informed a
+            reorganization around it</li>
+          <li class="eng"><span class="client">National Vision</span>
+            <span class="sector">&mdash; optical retail.</span>
+            Repositioned an existing brand and separated the sub-brand portfolio for growth,
+            identifying new business concepts to close a revenue gap</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="job-head">
+        <span class="employer">Orangefiery</span>
+        <span class="kind">Strategic communications consultancy &middot; New York</span>
+        <span class="dates">2021 &mdash; 2025</span>
+      </div>
+      <div class="titles">
+        Manager <span class="sep">|</span>
+        <span class="prior">Senior Associate &middot; Account Executive &middot; Assistant Account Executive</span>
+      </div>
+
+      <ul>
+        <li>Promoted three times in four years; led strategic direction and day-to-day
+            management for 4+ concurrent biotech, healthcare and corporate foundation
+            clients, partnering directly with C-suite executives</li>
+        <li>Led communications for FDA approval of a stem cell therapy product &mdash; media
+            relations, stakeholder messaging and cross-functional internal and external
+            comms delivered two weeks ahead of the PDUFA date</li>
+        <li>Developed and led strategy and execution of a $50M, five-year grant program for a
+            Fortune 500 retail client's corporate foundation, lifting client awareness 12%
+            (3x goal) within one year of launch</li>
+        <li>Led cross-functional launch campaign for a neurosurgical procedure in Upstate NY
+            across paid, owned and earned, generating 6M+ audience reach, 300+ webinar
+            registrations and 32 qualified patient leads within two weeks</li>
+        <li>Led pitching and proposal development for company-wide business development through
+            the agency's 43% growth year, ranked 12th fastest-growing agency by PRWeek (2024)</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-label">Capabilities</div>
+    <dl>
+      <div class="row">
+        <dt>Delivery &amp; operations</dt>
+        <dd>Engagement management, scoping and SOWs, resourcing and utilization forecasting,
+            budget and scope ownership</dd>
+      </div>
+      <div class="row">
+        <dt>Strategy &amp; craft</dt>
+        <dd>Brand positioning and architecture, portfolio strategy, platform vision, workshop
+            facilitation, executive storytelling</dd>
+      </div>
+      <div class="row">
+        <dt>AI</dt>
+        <dd><span class="fill">which tools, and what you use them for &mdash; the most
+            valuable line on this page</span></dd>
+      </div>
+      <div class="row">
+        <dt>Tools</dt>
+        <dd>Figma, FigJam, Miro, Notion, ClickUp, Google Workspace, Microsoft 365</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section>
+    <div class="section-label">Education &amp; interests</div>
+    <dl>
+      <div class="row">
+        <dt>Syracuse University</dt>
+        <dd>B.S. Public Relations (Newhouse) &middot; B.A. Policy Studies (Maxwell)</dd>
+      </div>
+      <div class="row">
+        <dt>Outside work</dt>
+        <dd>Pottery, amateur baking, playlist curation, concerts and matzo ball soup</dd>
+      </div>
+    </dl>
+  </section>
+
+  <div class="spacer"></div>
+
+</div>
+</body>
+</html>
