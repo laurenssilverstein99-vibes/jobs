@@ -7,13 +7,10 @@ single-page US Letter document with no browser headers.
 
 ## Getting it into Figma
 
-**Fast route.** Install the free **html.to.design** plugin, paste in `resume.html`, and
-you get editable layers. Caveat: everything arrives absolutely positioned, with no
-auto-layout. Fine for tweaking, annoying to restructure.
+Step-by-step build instructions are in **[FIGMA.md](FIGMA.md)** — both the plugin
+import and the native rebuild, with the auto-layout structure spelled out.
 
-**Better route.** Rebuild it natively from the spec below, using auto-layout for the
-bullet lists and the label/value rows. It takes longer and you end up with a file that
-actually flexes when you edit copy.
+The reference tables below are the same values, kept here as a quick lookup.
 
 ## Frame size, and why it matters
 
