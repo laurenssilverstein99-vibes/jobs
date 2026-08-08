@@ -3,6 +3,11 @@
 Two ways in. The plugin is faster; the rebuild gives you a file that actually flexes
 when you edit copy. Both produce the same design.
 
+**Never used Figma? Start with [FIGMA-FIRST-TIME.md](FIGMA-FIRST-TIME.md)**, which
+assumes no prior knowledge and walks through account setup, the plugin, and export.
+Also check whether you need Figma at all — `resume.pdf` in this folder is the finished
+design, already rendered.
+
 ---
 
 ## Before either route: frame size
